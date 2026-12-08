@@ -1,16 +1,8 @@
 
 package edu.iesrafaelalberti.minispringboottask.repository;
 
-import edu.iesrafaelalberti.minispringboottask.SimpleTask;
+import edu.iesrafaelalberti.minispringboottask.Task;
+import org.springframework.data.jpa.repository.JpaRepository;
 
-import java.util.List;
-import java.util.Optional;
-
-public interface TaskRepository {
-
-    SimpleTask save(SimpleTask task);
-
-    List<SimpleTask> findAll();
-
-    Optional<SimpleTask> findById(Long id);
+public interface TaskRepository extends JpaRepository<Task, Long> {
 }
